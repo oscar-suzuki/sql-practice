@@ -1,7 +1,7 @@
-# Import your libraries
+# Contact Information Completeness
+
 import pandas as pd
 
-# Start writing code
 null_count = techcorp_workforce[techcorp_workforce["phone_number"].isna()]["id"].nunique()
 total_count = techcorp_workforce["id"].nunique()
 
